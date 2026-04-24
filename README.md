@@ -45,6 +45,6 @@ allprojects {
 Add the dependency:
 ```kotlin
 dependencies {
-    implementation 'com.github.YOUR_USERNAME:AndroidLoggerLibrary:1.0.0'
+    implementation("com.github.nalamzap:AndroidLoggerLibrary:1.0.0")
 }
 ```
